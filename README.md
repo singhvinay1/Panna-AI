@@ -8,6 +8,8 @@ A modern, full-stack note-taking application with AI capabilities, real-time syn
 
 ## 🚀 Live Demo
 
+Live Link= https://panna-ai-bice.vercel.app/
+
 ### Landing Page
 ![Panna.ai Landing Page](public/landing.png)
 
